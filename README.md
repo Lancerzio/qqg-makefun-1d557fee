@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/Lancerzio/qqg-makefun-1d557fee/rank.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 [![reward](https://make.fun/badge/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee/Lancerzio/qqg-makefun-1d557fee/reward.svg)](https://make.fun/bounty/u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee?utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee)
 
-Holding Space is an original one-line joke about an AI assistant editing an error message. The Python entrypoint writes it to /output/entry.txt.
+Holding Space is an original one-line joke about an AI rewriting an error message. The Python entrypoint writes one UTF-8 line to `/output/entry.txt`.
 
 ## Run it
 
